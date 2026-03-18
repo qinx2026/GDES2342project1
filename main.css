@@ -1,0 +1,265 @@
+/*first css written by me Feburay 4 2026*/
+
+/*
+Resset
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+/*
+
+}
+*/
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    max-width: 1240px;
+    background-color: #dddddd;
+    padding: 0px 20px 0px 20px;  
+    /*
+    background-image: url("images/hero2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;  
+    width: 100%;
+    height: 700px;
+    */
+}
+h1, h2, h3, h4, h5, h6, p, a {
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: normal;
+    color: black;
+}
+
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.mirror-horizontal {
+  display: inline-block; /* Required for transform to work on span/text */
+  transform: scaleX(-1);
+}
+
+
+nav{
+    margin: 20px auto 20px auto;
+    border-bottom: 1px solid black;
+    text-align: right;
+    padding: 10px 40px 10px 40px;
+}
+nav a, nav p {
+    margin-left: 12px;
+}
+nav p {
+    display: inline;
+    color: #888;
+}
+nav a:hover {
+    color: gray;
+}
+    
+article img{
+    max-width: 100%;
+    }
+.main-home{
+    background-color: #c5c5c5;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    max-width: 1300px;
+    margin: 0px auto 0px auto;
+    align-items: center;
+   padding-bottom: 20px;
+}
+.main-home img{
+    border: 1px solid grey;
+    margin: 10px auto 10px auto;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 12px;
+}
+img:hover {
+  border: 3px solid grey;
+}
+
+.main-about {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: auto30px 30px 30px 30px;
+}
+
+.main-about img {
+    margin: 10px 20px 10px auto;
+    max-width: 70%;
+
+    border-radius: 12px;
+}
+/*
+.main-about img{
+    width: 70%;
+    margin-right: 20px;     
+}
+    */
+.main-item {
+    max-width: 1240px; 
+    margin: 0px auto 0px auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.main-item article{
+    width: 320px;
+    margin:20px 20px 20px 20px;
+    background-color:  #8061614f;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px 2px #666;
+    overflow: hidden;   
+}
+
+.main-item img{
+    margin: 10px 0px 10px 0px;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* emd from item*/
+.main-details{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 30px 30px 30px 30px;
+    padding-bottom: 200px;
+}
+.main-details img{
+    margin: 10px 1cqh 10px 0px;
+    max-width: 100%;
+    border-radius: 12px;
+      
+}
+.main-item1 h2{
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.main-thanks {
+    padding:30px 30px 30px 30px;
+    text-align: center;
+}
+.main-thanks img{
+    width: 70%;
+}
+.main-thanks p{
+    font-size: 4em;
+    font-style: italic;
+}
+
+article{
+    max-width: 1000px;
+    margin:2px 10px 2px 20px;
+    background-color:  rgb(184, 183, 183);
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px 2px #393939;
+    overflow: hidden;   
+}
+section{
+    max-width: 1000px;
+    margin :20px auto 20px auto;
+    border-bottom: 20px solid rgb(123, 46, 46);
+    padding: 20px;
+}
+
+/*FORM*/
+.section-form{
+    background: white;
+    padding: 20px 80px 20px 80px;
+    width: 700px;
+    margin: 0px auto;   
+}
+.section-form h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 16px;
+}
+.section-form input{
+    border:1px solid black;
+    height:24px;
+    font-size: 16px;
+    margin-bottom: 8px;
+    padding: 4px;
+    width: 100%;
+
+}
+.section-form textarea {
+    border:1px solid black;
+    font-size: 16px;
+    margin-bottom: 8px;
+    padding: 4px;
+    width: 100%;
+}
+
+.button{
+    background-color: rgb(212, 208, 205);
+    padding: 10px 14px 10px 14px;
+    margin: 10px auto;
+    width: fit-content;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+.button-Big {
+    background-color: dodgerblue;
+    padding: 10px 20px 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    text-decoration: none;
+    margin-top: 20px;
+} 
+
+footer{
+    display: flex;
+  /*  justify-content: center; */
+  justify-content:space-between;
+}
+
+h1{
+    color: black;
+    font-size: 3rem;
+    font-family: "swald Pro", sans-serif;
+    font-weight:bold;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+h3,h4,h5,h6{
+    font-size: 30px;
+    font-weight: normal;
+}
+p{
+    font-size: 18px;
+}
+
+
+
+/*end of reset*/
+
